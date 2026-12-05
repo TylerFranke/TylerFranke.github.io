@@ -32,11 +32,11 @@
 #  location: "Hamburg, Germany"
 #  date:     2026-01-29
 
-- title:    "Integrable systems and skein theory"
-  event:    "The Physics and Mathematics of Boundaries, Impurities, and Defects, Isaac Newton Institute"
-  location: "Cambridge, United Kingdom"
-  date:     2025-05-01
-  kind:     "Gong-show presentation"
+# - title:    "Integrable systems and skein theory"
+#   event:    "The Physics and Mathematics of Boundaries, Impurities, and Defects, Isaac Newton Institute"
+#   location: "Cambridge, United Kingdom"
+#   date:     2025-05-01
+#   kind:     "Gong-show presentation"
 
 - title:    "Dualities in the q-deformed Affleck-Kennedy-Lieb-Tasaki model"
   event:    "Tensor Categories, Quantum Symmetries, and Mathematical Physics, MATRIX Institute"
