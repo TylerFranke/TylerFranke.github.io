@@ -10,3 +10,10 @@
   location: "Dijon, France"
   date:     2027-04-08  
   url:     "https://www.math.univ-toulouse.fr/~mfaitg/" 
+
+  
+- name:     "Braiding Marburg"
+  location: "Marburg, Germany"
+  date:     2027-03-31  
+  url:     "https://braiding-marburg.gitlab.io/index.html" 
+  note: "I will present a poster"
